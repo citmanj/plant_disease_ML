@@ -1,0 +1,14 @@
+{
+    "model": "Custom CNN Model 2",
+    "selected_experiment": 2,
+    "learning_rate": 0.001,
+    "class_weights": false,
+    "test_accuracy": 0.8318661971830986,
+    "test_macro_f1": 0.8180158182396976,
+    "correct_predictions": 945,
+    "incorrect_predictions": 191,
+    "total_test_images": 1136,
+    "total_parameters": 24261,
+    "best_epoch": 8,
+    "training_time_minutes": 6.11
+}
