@@ -1,0 +1,10 @@
+{
+    "learning_rate": 0.0003,
+    "class_weights": false,
+    "validation_accuracy": 0.8958517210944396,
+    "validation_macro_f1": 0.8867041412518455,
+    "best_epoch": 6,
+    "best_validation_loss": 0.3103986382484436,
+    "epochs_completed": 11,
+    "training_time_minutes": 4.77
+}
