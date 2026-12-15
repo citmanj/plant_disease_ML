@@ -1,0 +1,28 @@
+{
+    "model_1": {
+        "model": "Custom CNN Model 1",
+        "model_number": 1,
+        "learning_rate": 0.0010000000474974513,
+        "class_weights": false,
+        "test_accuracy": 0.9110915492957746,
+        "test_macro_f1": 0.8899301964683746,
+        "correct_predictions": 1035,
+        "incorrect_predictions": 101,
+        "total_test_images": 1136,
+        "total_parameters": 111301,
+        "best_epoch": 9
+    },
+    "model_2": {
+        "model": "Custom CNN Model 2",
+        "model_number": 2,
+        "learning_rate": 0.0010000000474974513,
+        "class_weights": false,
+        "test_accuracy": 0.6329225352112676,
+        "test_macro_f1": 0.6419887703623285,
+        "correct_predictions": 719,
+        "incorrect_predictions": 417,
+        "total_test_images": 1136,
+        "total_parameters": 24261,
+        "best_epoch": 5
+    }
+}
