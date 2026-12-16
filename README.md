@@ -136,8 +136,8 @@ and evaluation metrics are stored in `results/`.
 
 | Metric | Zyanya's CNN | Citlaly's CNN |
 |---|---:|---:|
-| Test accuracy | 91.11% | 92.43% |
-| Test macro-F1 | 0.8995 | 0.9184 |
+| Test accuracy | 91.11% | 63.29% |
+| Test macro-F1 | 0.8995 | 0.6420 |
 | Parameters | 111,301 | 24,261 |
 
 Both models were evaluated using the same held-out test set
